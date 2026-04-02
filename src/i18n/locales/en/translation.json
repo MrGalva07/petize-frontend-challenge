@@ -1,0 +1,36 @@
+{
+  "common": {
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "tryAgain": "Try Again",
+    "back": "Back",
+    "language": "Language",
+    "searching": "Searching..."
+  },
+  "home": {
+    "title": "GitHub Explorer",
+    "subtitle": "Search for GitHub users and explore their repositories",
+    "searchPlaceholder": "Enter GitHub username...",
+    "searchButton": "Search User",
+    "userNotFound": "No user found with this username",
+    "searchError": "Error searching for user. Please try again."
+  },
+  "profile": {
+    "followers": "Followers",
+    "following": "Following",
+    "repositories": "Repositories",
+    "sortBy": "Sort by:",
+    "noRepos": "This user has no public repositories",
+    "stars": "stars",
+    "updated": "Updated",
+    "website": "Website",
+    "twitter": "Twitter",
+    "sortOptions": {
+      "created": "Date created",
+      "updated": "Date updated",
+      "pushed": "Recently pushed",
+      "full_name": "Name"
+    }
+  }
+}
